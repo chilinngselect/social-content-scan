@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+
+# Your own scan data, if you work inside this folder
+/scan-setup.md
+/tactic-bank.md
+/scans/
